@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: gray;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+#title {
+    font-size: 3em;
+    margin-top: 100px;
+    margin-left: 750px;
+}
+
+#line {
+    margin-top: 200px;
+    position: absolute;
+    height: 5px;
+    width: 100%;
+    background-color: white;
+}
+
+#secretSquare {
+    color: gray;
+    margin-top: 145px;
+    margin-left: 800px;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+    width: 300px;
+    height: 115px;
+    position: absolute;
+    font-size: 3em;
+    border-radius: 10px;
+}
+
+#secretNumber {
+    position: center;
+    margin-top: 30px;
+}
+
+#guess {
+    text-align: center;
+    margin-top: 350px;
+    margin-left: 450px;
+    position: absolute;
+    width: 300px;
+    height: 115px;
+    font-size: 3em;
+    caret-color: transparent;
+    border-radius: 15px;
+    border-color: none;
+    color: gray;
+    border: none;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input:focus {
+    outline: none;
+}
+
+#submit {
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    border: none;
+    margin-left: 530px;
+    margin-top: 500px;
+    font-size: 1.5em;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+#submit:hover {
+    background-color: blue;
+    color: gray;
+    transition-duration: 0.2s;
+}
+
+#stats {
+    position: absolute;
+    font-size: 1.5em;
+    margin-left: 1200px;
+    margin-top: 300px;
+}
+
+#scoreText {
+    position: absolute;
+    font-size: 1.5em;
+    margin-left: 1200px;
+    margin-top: 375px;
+}
+
+#highestScoreText {
+    position: absolute;
+    font-size: 1.5em;
+    margin-left: 1200px;
+    margin-top: 450px;
+}
+
+#again {
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    border: none;
+    font-size: 1.5em;
+    top: 35px;
+    left: 35px;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+#again:hover {
+    background-color: blue;
+    color: gray;
+    transition-duration: 0.2s;
+}
+
+#instructions {
+    position: absolute;
+    right: 35px;
+    top: 35px;
+}
+
+
+

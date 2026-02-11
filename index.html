@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="top">
+        
+
+        <div id="line"></div>
+        <div id="secretSquare"><p id="secretNumber">?</p></div>
+        <h1 id="title">Guess The Number!</h1>
+        <p id="instructions">( guess from 1 to 1000 )</p>
+        <input type="button" value="Again!" id="again">
+    
+    </div>
+
+    <div id="bottom">
+
+        <input type="number" id="guess">
+        <input type="button" id="submit" value="Guess!">
+
+        <h2 id="stats" class="rightBottom">Waiting for guess...</h2>
+        <h2 id="scoreText" class="rightBottom">Score: <span id="score">20</span></h2>
+        <h2 id="highestScoreText" class="rightBottom">HighestScore: <span id="highestScore"></span></h2>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
